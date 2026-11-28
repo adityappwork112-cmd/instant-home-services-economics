@@ -1,0 +1,7 @@
+company,scenario,breakeven_quarter,cumulative_burn_cr,peak_quarterly_loss_cr,jobs_per_day_end_k,assump_job_growth,assump_nov_growth,assump_d,assump_fixed_growth,assump_cap,assump_core_growth
+Snabbit,Bear,not within 12 quarters,2142,200,104,0.08,-0.03,8,0.08,0.15,
+Snabbit,Base,not within 12 quarters,1010,148,164,0.18,0.02,18,0.06,0.15,
+Snabbit,Bull,Q4 FY28,499,145,275,0.3,0.04,30,0.05,0.15,
+Urban Company (consolidated),Bear,not within 12 quarters,1520,150,109,0.1,-0.03,15,,,0.05
+Urban Company (consolidated),Base,Q4 FY28,501,144,188,0.22,0.01,35,,,0.12
+Urban Company (consolidated),Bull,Q2 FY28,284,144,326,0.35,0.03,55,,,0.2
