@@ -1,10 +1,10 @@
 # Instant home services in India: unit economics, scenarios, and lessons from Zomato and Swiggy
 
 Secondary research on Urban Company (listed), Snabbit (unlisted) and Pronto, using public sources only.
-**Status: DRAFT for author review.** Facts and projections are kept apart:
+**Status: published 28 Nov 2026. Next review Feb 2027.** Facts and projections are kept apart:
 - `data/*.csv` hold sourced facts. Every row has a source URL and a claim type (statutory filing, company-reported, founder-claim, press, broker note).
 - `model.py` holds **projections**. They are my assumptions run through simple arithmetic. They are not forecasts of record.
-- Open each URL and confirm before publishing. Figures are as read on 28 Nov 2026.
+- Figures are as read on 28 Nov 2026. Each row's `accessed` date and source URL let you check them. A few sources (Reuters, TechCrunch, a Taylor and Francis paper) block automated checks, so open those in a browser.
 
 ## Summary (read this first)
 **Scope:** public-source analysis of three Indian instant home service players, as of 28 Nov 2026. Audience: someone deciding how much weight to put on reported numbers and on the growth story.
