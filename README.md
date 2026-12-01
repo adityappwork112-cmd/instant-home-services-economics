@@ -160,6 +160,3 @@ Does not show: access to private data, a company model with a balance sheet and 
 
 ## Next steps I would take
 Read the Snabbit FY26 filing directly instead of press reports, add a cash and runway layer, test the take-rate assumption against Pronto's and Snabbit's disclosures when available, and refresh the numbers each quarter.
-
-## Author's note
-Built with AI assistance for research and code. Author reviewed and is responsible for all claims.
